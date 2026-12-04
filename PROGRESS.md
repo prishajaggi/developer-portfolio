@@ -5,10 +5,9 @@
 ---
 
 ## HackerRank
-
-- Profile URL: [Add your HackerRank profile URL]
+- Profile URL: Pending
 - Problems completed:
-  - Say Hello, World! With Python
+  - Say 'Hello, World!' With Python
   - Python If-Else
   - Arithmetic Operators
 - Skill test: Python (Basic) — Attempted
@@ -17,15 +16,19 @@
 ## LeetCode
 
 - Profile URL: Pending
-- Problems attempted: 0
-- Easy solved: 0
+- Problems attempted:
+  - Two Sum
+  - Palindrome Number
+- Easy solved: Update based on submission results
 - Medium attempted: 0
 
 ## freeCodeCamp
 
 - Profile URL: Pending
 - Current track: Responsive Web Design
-- Progress: Not started
+- Build a Curriculum Outline: 11 steps completed
+- Cat Photo App: Not started
+- Cafe Menu: Not completed (substituted with Curriculum Outline)
 
 ---
 
@@ -40,5 +43,5 @@
 ## Monthly Milestones
 
 - Month 1: Complete introductory HackerRank problems and attempt Python Basic test.
-- Month 2: Practise LeetCode Easy problems and complete HTML labs on freeCodeCamp.
+- Month 2: Practise LeetCode Easy problems and complete freeCodeCamp HTML labs.
 - Month 3: Work towards HackerRank certification and improve problem-solving skills.
