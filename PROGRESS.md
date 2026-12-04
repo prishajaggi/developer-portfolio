@@ -5,7 +5,7 @@
 ---
 
 ## HackerRank
-- Profile URL: Pending
+- Profile URL: https://www.hackerrank.com/profile/h2601730271
 - Problems completed:
   - Say 'Hello, World!' With Python
   - Python If-Else
@@ -15,7 +15,7 @@
 
 ## LeetCode
 
-- Profile URL: Pending
+- Profile URL: https://leetcode.com/u/Prrishaaaa/
 - Problems attempted:
   - Two Sum
   - Palindrome Number
@@ -24,7 +24,7 @@
 
 ## freeCodeCamp
 
-- Profile URL: Pending
+- Profile URL: https://www.freecodecamp.org/GeekBillu
 - Current track: Responsive Web Design
 - Build a Curriculum Outline: 11 steps completed
 - Cat Photo App: Not started
